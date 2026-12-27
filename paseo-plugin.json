@@ -1,0 +1,1 @@
+{"id":"paseo-visual-edit","name":"Visual Edit","description":"Open a local Glide visual editor for an explicitly selected development workspace.","requirements":{"paseo":">=0.22.4","app":">=0.22.4"}}
